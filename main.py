@@ -10,7 +10,7 @@ import os
 import sys
 
 ENTRY = (
-    "Fire extinguisher, c. 2003. Red, untouched, inspected annually; "
+    "Fire extinguisher, c. 2003. Red steel, untouched, inspected annually; "
     "the tribe's only god that worked, never once called upon. "
     "Gift of Safety, who prayed it stayed that way."
 )
